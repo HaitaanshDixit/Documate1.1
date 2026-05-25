@@ -281,38 +281,6 @@ text_splitter = RecursiveCharacterTextSplitter(
 
 ---
 
-## Deployment
-
-### Deploy with Docker
-
-```dockerfile
-FROM python:3.10-slim
-
-WORKDIR /app
-
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
-
-COPY . .
-
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
-```
-
-```bash
-docker build -t documate1.1 .
-docker run -p 8000:8000 --env-file .env documate1.1
-```
-
-### Deploy to Railway/Render
-
-1. Push code to GitHub
-2. Connect repo to Railway/Render
-3. Add environment variable: `GROQ_API_KEY`
-4. Build command: `pip install -r requirements.txt`
-5. Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
-
----
-
 ## Contributing
 
 Contributions welcome! Here's how:
