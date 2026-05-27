@@ -23,7 +23,7 @@ class RAGPipeline:
 
         self.llm = ChatGroq(
             model_name="llama-3.3-70b-versatile",
-            temperature=0.3
+            temperature=0.7
         )
 
         self.embeddings = HuggingFaceEmbeddings(
