@@ -7,7 +7,7 @@ from src.rag_pipeline import RAGPipeline
 
 app = FastAPI()
 
-# Global pipeline instance (created at startup)
+# Global pipeline instance created at the startup
 rag_pipeline = None
 
 @app.on_event("startup")
@@ -20,7 +20,7 @@ def startup_event():
         print(f"[ERROR] Failed to initialize RAG pipeline: {e}")
         raise
     
-#simple html
+#frontend 
 @app.get("/", response_class=HTMLResponse)
 def index():
 
