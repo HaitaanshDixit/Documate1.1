@@ -8,7 +8,7 @@ Documate1.1 is a simple yet powerful tool that lets you upload any document and 
 
 ## What It Does
 
-Have a long PDF, a research paper, or a technical manual? Don't read the whole thing — just upload it and ask:
+Have a long PDF, a research paper, or a technical manual? Don't read the whole thing : just upload it and ask:
 
 - *"What are the main findings in this report?"*
 - *"Summarize the methodology section."*
@@ -20,12 +20,12 @@ Documate1.1 finds the relevant parts, reads them, and gives you a straight answe
 
 ## Features
 
--  **Upload any document** — PDF, DOCX, TXT, and more
--  **Semantic search** — Finds relevant sections using vector embeddings, not just keywords
--  **Natural language answers** — Powered by LangChain + Groq/OpenAI LLMs
--  **Fast retrieval** — FAISS vector indexing for instant search
--  **Simple web interface** — No CLI needed, just upload and ask via browser
--  **Local processing** — Documents processed locally, not sent to third-party services (except LLM API calls)
+-  **Upload any document** : PDF, DOCX, TXT, and more
+-  **Semantic search** : Finds relevant sections using vector embeddings, not just keywords
+-  **Natural language answers** : Powered by LangChain + Groq/OpenAI LLMs
+-  **Fast retrieval** : FAISS vector indexing for instant search
+-  **Simple web interface** : No CLI needed, just upload and ask via browser
+-  **Local processing** : Documents processed locally, not sent to third-party services (except LLM API calls)
 
 ---
 
@@ -153,11 +153,11 @@ These findings are discussed primarily in Section 3.2 and Section 4.1 of the pap
 
 ### Key Components
 
-1. **Document Loader** (`src/loader.py`) — Loads and parses uploaded documents using the `unstructured` library
-2. **RAG Pipeline** (`src/rag_pipeline.py`) — Handles embedding, indexing, retrieval, and LLM generation
-3. **FAISS Index** — Stores document chunk embeddings for similarity search
-4. **LangChain** — Orchestrates the retrieval and generation workflow
-5. **FastAPI** — Serves the web interface and handles file uploads
+1. **Document Loader** (`src/loader.py`) : Loads and parses uploaded documents using the `unstructured` library
+2. **RAG Pipeline** (`src/rag_pipeline.py`) : Handles embedding, indexing, retrieval, and LLM generation
+3. **FAISS Index** : Stores document chunk embeddings for similarity search
+4. **LangChain** : Orchestrates the retrieval and generation workflow
+5. **FastAPI** : Serves the web interface and handles file uploads
 
 ---
 
@@ -310,11 +310,11 @@ This project is open source and available under the MIT License.
 
 ## Acknowledgments
 
-- **LangChain** — For providing the RAG framework
-- **FAISS** — For efficient vector similarity search
-- **Groq** — For free-tier LLM API access
-- **HuggingFace** — For sentence-transformers embeddings
-- **unstructured** — For robust document parsing
+- **LangChain** : For providing the RAG framework
+- **FAISS** : For efficient vector similarity search
+- **Groq** : For free-tier LLM API access
+- **HuggingFace** : For sentence-transformers embeddings
+- **unstructured** : For robust document parsing
 
 ---
 
