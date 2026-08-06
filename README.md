@@ -1,4 +1,4 @@
-# Documate1.1 📄
+# Documate1.1
 
 > **Document Q&A powered by RAG (Retrieval-Augmented Generation)**
 
@@ -161,7 +161,7 @@ These findings are discussed primarily in Section 3.2 and Section 4.1 of the pap
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Documate1.1/
@@ -278,27 +278,6 @@ text_splitter = RecursiveCharacterTextSplitter(
 ### Issue: LLM returning generic answers
 
 **Solution:** The document might be too large. Try splitting it into smaller sections or increasing the `chunk_size` parameter.
-
----
-
-## Contributing
-
-Contributions welcome! Here's how:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Make your changes
-4. Test thoroughly
-5. Commit: `git commit -m "Add: your feature description"`
-6. Push: `git push origin feature/your-feature`
-7. Open a Pull Request
-
-**Areas for contribution:**
-- Support for more document formats (Excel, PowerPoint)
-- Multi-document querying
-- Conversational memory (follow-up questions)
-- Better UI (Streamlit or React frontend)
-- Caching layer for faster repeat queries
 
 ---
 
